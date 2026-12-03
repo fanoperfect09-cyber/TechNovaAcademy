@@ -1,0 +1,12 @@
+{
+  "name": "technova-academy",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TechNova Academy static site with Stripe Checkout functions.",
+  "dependencies": {
+    "stripe": "^17.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
