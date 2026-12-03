@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" fill="none" aria-hidden="true">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" stroke="#80a89d" stroke-opacity=".26"/></pattern>
+    <linearGradient id="glow" x1="1060" y1="70" x2="530" y2="625" gradientUnits="userSpaceOnUse"><stop stop-color="#c9f2d4" stop-opacity=".74"/><stop offset="1" stop-color="#dff8ea" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1440" height="720" fill="url(#grid)"/>
+  <circle cx="1083" cy="204" r="328" fill="url(#glow)"/>
+  <g stroke="#1b5d4a" stroke-width="2" stroke-opacity=".38"><path d="M872 113h143l33 33h165"/><path d="M962 423h89l35-35h185"/><path d="M696 550h168l45-45h115"/><path d="M1145 576v-65h92"/></g>
+  <g fill="#1b5d4a" fill-opacity=".62"><circle cx="872" cy="113" r="6"/><circle cx="1213" cy="146" r="6"/><circle cx="962" cy="423" r="6"/><circle cx="1271" cy="393" r="6"/><circle cx="696" cy="550" r="6"/><circle cx="1024" cy="510" r="6"/><circle cx="1237" cy="511" r="6"/></g>
+  <g fill="#1b5d4a" fill-opacity=".58" font-family="monospace" font-size="19"><text x="855" y="292">const path = build();</text><text x="804" y="326">if (ready) ship();</text><text x="1053" y="633">&lt;/&gt; 0101 1010</text></g>
+</svg>

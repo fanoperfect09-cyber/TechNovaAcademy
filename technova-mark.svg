@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title>TechNova Academy</title>
+  <defs>
+    <linearGradient id="crest" x1="12" y1="7" x2="84" y2="91" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#143e46"/>
+      <stop offset="1" stop-color="#0d2a33"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#crest)" d="M48 4 84 17v27c0 22.5-14.6 39.1-36 48C26.6 83.1 12 66.5 12 44V17L48 4Z"/>
+  <path fill="none" stroke="#d5ae54" stroke-width="2.5" d="M48 10 78 21v22.5c0 18.2-11.4 32.4-30 40.7-18.6-8.3-30-22.5-30-40.7V21L48 10Z"/>
+  <path fill="#fffdf4" d="M30 64V31h7.1l18.7 20.2V31H66v33h-7L40.2 43.6V64H30Z"/>
+  <path fill="#d5ae54" d="m70.1 24 1.9 4.3 4.5 1.8-4.5 1.8-1.9 4.3-1.8-4.3-4.5-1.8 4.5-1.8 1.8-4.3Z"/>
+</svg>
